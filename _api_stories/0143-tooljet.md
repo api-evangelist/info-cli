@@ -1,7 +1,7 @@
 ---
-title: Build an Invoice Verification App With ToolJet MCP
-link: https://blog.tooljet.com/invoice-verification-app/
-published: '2026-09-24'
+title: Build a Multilingual Service Desk with ToolJet MCP and Jev
+link: https://blog.tooljet.com/multilingual-service-desk-app/
+published: '2026-10-08'
 provider: tooljet
 repo: https://github.com/api-evangelist/tooljet
 domain: blog.tooljet.com
