@@ -1,8 +1,7 @@
 ---
-title: 'Two public records of MCP tool definitions, one day, 23,190 servers: where
-  they agree'
-link: https://modelmarket.dev/blog/two-public-records-of-mcp-tool-definitions-one-day-23190-servers-where-they-agree/
-published: '2026-10-31'
+title: An MCP tool set can gain a digest without changing
+link: https://modelmarket.dev/blog/an-mcp-tool-set-can-gain-a-digest-without-changing/
+published: '2026-11-07'
 provider: modelmarket-dev
 repo: https://github.com/api-evangelist/modelmarket-dev
 domain: modelmarket.dev
