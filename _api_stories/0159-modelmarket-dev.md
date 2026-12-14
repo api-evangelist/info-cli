@@ -1,7 +1,8 @@
 ---
-title: We rechecked 292 failing MCP packages. 12 newer releases now list tools.
-link: https://modelmarket.dev/blog/we-rechecked-292-failing-mcp-packages-12-newer-releases-now-list-tools/
-published: '2026-10-25'
+title: 'Two public records of MCP tool definitions, one day, 23,190 servers: where
+  they agree'
+link: https://modelmarket.dev/blog/two-public-records-of-mcp-tool-definitions-one-day-23190-servers-where-they-agree/
+published: '2026-10-31'
 provider: modelmarket-dev
 repo: https://github.com/api-evangelist/modelmarket-dev
 domain: modelmarket.dev
